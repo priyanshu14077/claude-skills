@@ -1,32 +1,56 @@
-# OneWave Claude Skills — Scraped Pages
+# Claude Skills Library
 
-Source landing page: [https://www.onewave-ai.com/resources/claude-skills](https://www.onewave-ai.com/resources/claude-skills)
+Local mirror of the [OneWave AI Claude Skills library](https://www.onewave-ai.com/resources/claude-skills) with scraped sources, upstream files, and SEO/AEO static pages.
 
-This project saves the **source of every skill page linked from that landing page** (187 pages).
+## What's included
 
-## Output
+| Path | Description |
+|------|-------------|
+| `scraped-pages/` | Raw HTML + extracted `SKILL.md` for all **187** landing-page links |
+| `claude-skills/` | Full upstream GitHub mirror (**205** skills, includes reference files) |
+| `site/` | SEO/AEO optimised static HTML (**188** pages: index + 187 skills) |
+| `scrape_pages.py` | Scraper for OneWave skill pages |
+| `generate_site.py` | Builds the static HTML site from scraped data |
 
-```
-scraped-pages/
-├── _landing/
-│   └── page.html          # landing page HTML source
-├── agent-army/
-│   ├── page.html          # full HTML source of the skill page
-│   ├── SKILL.md           # skill content from the "What it does" section
-│   └── meta.json          # url, slug, byte size
-├── code-review-pro/
-│   └── ...
-└── manifest.json          # index of all scraped pages
-```
-
-## Re-scrape
+## Commands
 
 ```bash
+# Re-scrape linked pages from OneWave
 python3 scrape_pages.py
+
+# Regenerate SEO HTML site
+python3 generate_site.py
+
+# Preview locally
+python3 -m http.server 8080 --directory site
 ```
 
-## Notes
+## Deploy (GitHub Pages)
 
-- `page.html` is the raw HTML returned by each linked URL.
-- `SKILL.md` is extracted from the rendered skill content on each detail page.
-- The separate `claude-skills/` folder is a GitHub clone of the upstream repo (205 skills, includes extra reference files). Use `scraped-pages/` if you specifically want what is linked from the landing page.
+Publish the `site/` folder via GitHub Pages. Default canonical URL in generated pages:
+
+`https://priyanshu14077.github.io/claude-skills`
+
+Override when regenerating:
+
+```bash
+SITE_URL=https://your-domain.com python3 generate_site.py
+```
+
+## Install a skill into Claude Code
+
+```bash
+mkdir -p ~/.claude/skills/agent-army
+cp claude-skills/agent-army/SKILL.md ~/.claude/skills/agent-army/
+```
+
+Or clone upstream directly:
+
+```bash
+git clone https://github.com/OneWave-AI/claude-skills.git ~/.claude/skills
+```
+
+## Source attribution
+
+- Website: [onewave-ai.com/resources/claude-skills](https://www.onewave-ai.com/resources/claude-skills)
+- Upstream repo: [OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills) (MIT)
