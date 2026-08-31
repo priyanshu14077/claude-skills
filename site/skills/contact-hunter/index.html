@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Hunter — Free Claude Skill | Claude Skills Library</title>
+  <meta name="description" content="Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Claude Skills Library">
+  <link rel="canonical" href="https://priyanshu14077.github.io/claude-skills/skills/contact-hunter/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Contact Hunter — Free Claude Skill | Claude Skills Library">
+  <meta property="og:description" content="Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f">
+  <meta property="og:url" content="https://priyanshu14077.github.io/claude-skills/skills/contact-hunter/">
+  <meta property="og:site_name" content="Claude Skills Library">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Hunter — Free Claude Skill | Claude Skills Library">
+  <meta name="twitter:description" content="Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Contact Hunter", "description": "Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f", "url": "https://priyanshu14077.github.io/claude-skills/skills/contact-hunter/", "isPartOf": {"@type": "WebSite", "name": "Claude Skills Library", "url": "https://priyanshu14077.github.io/claude-skills/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://priyanshu14077.github.io/claude-skills/"}, {"@type": "ListItem", "position": 2, "name": "Skills", "item": "https://priyanshu14077.github.io/claude-skills/#skills"}, {"@type": "ListItem", "position": 3, "name": "Contact Hunter", "item": "https://priyanshu14077.github.io/claude-skills/skills/contact-hunter/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Contact Hunter", "description": "Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f", "codeRepository": "https://github.com/OneWave-AI/claude-skills/tree/main/contact-hunter", "programmingLanguage": "Markdown", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Contact Hunter Claude skill?", "acceptedAnswer": {"@type": "Answer", "text": "Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f"}}, {"@type": "Question", "name": "How do I install Contact Hunter?", "acceptedAnswer": {"@type": "Answer", "text": "Create ~/.claude/skills/contact-hunter/SKILL.md and paste the skill content, or clone the OneWave-AI/claude-skills repository. Claude Code loads skills automatically with no restart."}}, {"@type": "Question", "name": "When should I use Contact Hunter?", "acceptedAnswer": {"@type": "Answer", "text": "Use Contact Hunter when your task matches the skill description: Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f"}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Install the Contact Hunter Claude skill", "description": "Add Contact Hunter to Claude Code in under a minute.", "step": [{"@type": "HowToStep", "position": 1, "name": "Create the skill folder", "text": "mkdir -p ~/.claude/skills/contact-hunter"}, {"@type": "HowToStep", "position": 2, "name": "Download SKILL.md", "text": "Save the skill file to ~/.claude/skills/contact-hunter/SKILL.md"}, {"@type": "HowToStep", "position": 3, "name": "Start using the skill", "text": "Claude Code picks up the skill immediately — describe your task or invoke it by name."}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">Claude Skills Library</a>
+      <nav aria-label="Primary">
+        <a href="../../index.html">All skills</a>
+        <a href="https://github.com/OneWave-AI/claude-skills/tree/main/contact-hunter" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+      <a href="../../index.html">Home</a> / <a href="../../index.html#skills">Skills</a> / <span>Contact Hunter</span>
+    </nav>
+    <article itemscope itemtype="https://schema.org/SoftwareSourceCode">
+      <p class="eyebrow">Sales</p>
+      <h1 itemprop="name">Contact Hunter</h1>
+      <p class="lead" itemprop="description">Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f</p>
+      <section aria-labelledby="what-is">
+        <h2 id="what-is">What is Contact Hunter?</h2>
+        <p>Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f This free Claude skill teaches Claude how to handle a specific workflow with structured steps and best practices.</p>
+      </section>
+      <section aria-labelledby="skill-content" class="skill-content">
+        <h2 id="skill-content">Skill instructions</h2>
+        <h2>Contact Hunter</h2>
+<p>Find and enrich publicly available contact information from multiple sources with full source attribution.</p>
+<p>This skill guides the search process and organizes results. It does not directly access paid APIs; it produces structured queries, suggests where to look, then validates and formats what is found.</p>
+<h3>Contents</h3>
+<ul>
+<li><code>references/search-queries.md</code> — per-target search briefs and reusable query patterns</li>
+<li><code>references/output-templates.md</code> — data collection template, contact card, bulk CSV, email-pattern report, export formats</li>
+<li><code>references/compliance.md</code> — allowed/not-allowed rules, best practices, verification steps</li>
+</ul>
+<h3>Workflow</h3>
+<ol>
+<li>Identify the search type: person, company, role, email verification, or bulk enrichment.</li>
+</ol>
+<ol>
+<li>Gather search parameters: name, company, job title, location, industry, LinkedIn URL, email domain, and any other identifiers.</li>
+</ol>
+<ol>
+<li>Select sources to check: LinkedIn, company website (About/Team/Contact/Leadership), GitHub (developers), Twitter/X, professional directories, public databases, and any paid tools the user has access to (ZoomInfo, Apollo.io, Hunter.io, RocketReach).</li>
+</ol>
+<ol>
+<li>Build the search plan using the query patterns in <code>references/search-queries.md</code>. Produce a per-target brief with LinkedIn, Google, company-website, email-pattern, and GitHub queries.</li>
+</ol>
+<ol>
+<li>Detect the company email pattern from confirmed addresses, then derive candidate emails. See the email-pattern report in <code>references/output-templates.md</code>.</li>
+</ol>
+<ol>
+<li>Collect and verify results. Cross-reference multiple sources and run the verification steps in <code>references/compliance.md</code> before recording any field.</li>
+</ol>
+<ol>
+<li>Format output using the templates in <code>references/output-templates.md</code>: data collection template, individual contact card, or bulk CSV. Export as CSV, JSON, vCard, or CRM-specific CSV (Salesforce, HubSpot) as requested.</li>
+</ol>
+<ol>
+<li>For enrichment of existing contacts, refresh: current job title, company changes, updated contact info, social profiles, company information, reporting structure, and recent activity.</li>
+</ol>
+<h3>Quality bar</h3>
+<p>Ensure every contact record includes all available fields, cites its sources, carries a confidence/verification level and freshness date, follows data-privacy law, is formatted consistently, notes contact preferences, provides role context (tenure, team), flags uncertainties, and suggests verification steps. Operate only within the rules in <code>references/compliance.md</code>.</p>
+<h3>Example triggers</h3>
+<ul>
+<li>&quot;Find the VP of Sales at Acme Corp&quot;</li>
+<li>&quot;Get contact info for John Smith at Microsoft&quot;</li>
+<li>&quot;Find engineering managers at Stripe&quot;</li>
+<li>&quot;Enrich this list of contacts with emails&quot;</li>
+<li>&quot;What&#x27;s the email pattern at Google?&quot;</li>
+<li>&quot;Find the marketing team at HubSpot&quot;</li>
+</ul>
+      </section>
+      <section aria-labelledby="install" class="install">
+        <h2 id="install">Install in Claude Code</h2>
+        <pre><code>mkdir -p ~/.claude/skills/contact-hunter
+curl -sL https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/contact-hunter/SKILL.md -o ~/.claude/skills/contact-hunter/SKILL.md</code></pre>
+      </section>
+      <section aria-labelledby="faq" class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <dl>
+          <dt>What is the Contact Hunter Claude skill?</dt>
+          <dd>Search and extract contact information for people or companies including names, phone numbers, emails, job titles, and LinkedIn profiles. Aggregates data f</dd>
+          <dt>Is Contact Hunter free to use?</dt>
+          <dd>Yes. Skills from the OneWave library are MIT licensed and free for personal and commercial use.</dd>
+          <dt>Where does the skill file go?</dt>
+          <dd>Personal skills live in <code>~/.claude/skills/contact-hunter/SKILL.md</code>. Project-specific skills go in <code>.claude/skills/</code> inside your repo.</dd>
+        </dl>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Mirrored from <a href="https://www.onewave-ai.com/resources/claude-skills/contact-hunter" rel="noopener">OneWave AI</a>. Source: <a href="https://github.com/OneWave-AI/claude-skills" rel="noopener">OneWave-AI/claude-skills</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
